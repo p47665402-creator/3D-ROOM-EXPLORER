@@ -30,4 +30,4 @@ L'APK utilise Android WebView et charge Three.js depuis jsDelivr. Une connexion 
 ## Performance
 Ombres désactivées, géométrie légère et pixel ratio limité à 1.5 pour les téléphones modestes.
 
-Version prototype : v0.2.0.
+Version prototype : v0.2.0. La compilation Android est automatisée par GitHub Actions.
